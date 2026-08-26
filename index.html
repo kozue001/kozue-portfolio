@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="刘多奎的技术美术与AIGC视觉作品集">
+  <title>刘多奎｜技术美术与 AIGC</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portrait.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="model-live.css">
+  <link rel="stylesheet" href="gallery-live.css">
+  <link rel="stylesheet" href="video-embed.css">
+  <link rel="stylesheet" href="honors.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="workflow-tabs.css">
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <header class="nav wrap">
+    <a href="#top" class="logo">Kozue<span></span><small>VISUAL SYSTEMS</small></a>
+    <nav><a href="#impact">影响力</a><a href="#models">模型作品</a><a href="#gallery">精选图像</a><a href="#workflow">AIGC 项目</a><a href="#videos">AI 视频</a><a href="#projects">项目经历</a><a href="#capabilities">能力工具</a></nav>
+    <a class="nav-cta" href="#contact">建立联系 ↗</a>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <p class="kicker"><i></i> BEIJING · VISUAL PRODUCTION</p>
+        <h1>刘多奎<small>LIU DUOKUI</small></h1>
+        <h2>技术美术 <b>／</b> 模型训练师 <b>／</b> AI视频全流程制作<br>AIGC视觉工作流设计</h2>
+        <p class="lead">把复杂的生成式 AI 技术，转化为<span>稳定、可复用、可协作</span>的视觉生产流程。专注模型训练、ComfyUI 工作流设计与 AI 视频全流程制作。</p>
+        <div class="actions"><a class="button" href="#models">探索作品 ↓</a><a href="https://civitai.com/user/kozue" target="_blank" rel="noreferrer">CIVITAI 主页 ↗</a></div>
+      </div>
+      <div class="portrait reveal">
+        <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+        <img class="portrait-image" src="assets/images/profile/liuduokui-portrait.webp" alt="刘多奎在技术美术工作室中的个人肖像">
+        <div class="scan"></div><p>PROFILE_IMAGE <b>LIU DUOKUI</b></p>
+      </div>
+      <div class="stats reveal"><div><strong>15<sup>+</sup></strong><span>年项目与管理经验</span></div><div><strong>1K<sup>+</sup></strong><span>累计发布模型</span></div><div><strong>1M<sup>+</sup></strong><span>累计下载</span></div><div><strong>2M<sup>+</sup></strong><span>累计运行</span></div></div>
+    </section>
+
+    <section id="impact" class="section wrap">
+      <header class="section-head reveal"><div><small>01 / IMPACT</small><h2>影响力与荣誉</h2></div><p>以稳定的模型资产服务创作者，<br>以可落地的视觉方案连接平台与品牌。</p></header>
+      <div class="impact reveal">
+        <article class="rank"><span>2023 · CIVITAI GLOBAL AUTHOR</span><div class="big-eight">08</div><h3><span>Civitai</span><br>全站作者 <b>第 8 名</b></h3><a href="https://civitai.com/user/kozue" target="_blank" rel="noreferrer">查看公开主页 ↗</a></article>
+        <div class="metrics"><article><small>COMMUNITY</small><strong>7K+</strong><p>Civitai 粉丝</p></article><article><small>ASSETS</small><strong>1K+</strong><p>全网发布模型</p></article><article><small>DOWNLOADS</small><strong>1M+</strong><p>累计下载</p></article><article><small>RUNS</small><strong>2M+</strong><p>累计运行</p></article></div>
+        <button class="honor open-modal" data-type="honor" data-src="assets/images/honors/honor-alibaba.webp" data-name="阿里平台特邀 AIGC 创作者奖杯"><img class="honor-image" src="assets/images/honors/honor-alibaba.webp" alt="阿里平台特邀 AIGC 创作者奖杯"><small>平台认可</small><h3>阿里平台特邀作者</h3><i>点击查看大图 ＋</i></button>
+        <button class="honor open-modal" data-type="honor" data-src="assets/images/honors/honor-miaoya.webp" data-name="妙鸭相机合作设计师聘书"><img class="honor-image" src="assets/images/honors/honor-miaoya.webp" alt="妙鸭相机合作设计师聘书"><small>商业合作</small><h3>妙鸭相机合作设计师</h3><i>点击查看大图 ＋</i></button>
+      </div>
+    </section>
+
+    <section id="models" class="section models-section">
+      <header class="section-head wrap reveal"><div><small>02 / MODEL LIBRARY</small><h2>模型作品库</h2></div><p>风格模型、角色模型与视觉实验。<br>规模化生产，也保持对风格的精确控制。</p></header>
+      <div class="model-row reveal" id="rowA"></div><div class="model-row reverse reveal" id="rowB"></div>
+      <div class="model-foot wrap"><span>HOVER TO PAUSE · CLICK TO EXPAND</span><a href="https://civitai.com/user/kozue" target="_blank" rel="noreferrer">浏览全部作品 ↗</a></div>
+    </section>
+
+    <section id="gallery" class="section wrap">
+      <header class="section-head reveal"><div><small>03 / SELECTED IMAGES</small><h2>精选 AI 图像</h2></div><p>从概念到成片，以一致的视觉语言<br>构建角色、场景与叙事氛围。</p></header>
+      <div class="gallery reveal" id="galleryGrid"></div>
+    </section>
+
+    <section id="workflow" class="section wrap">
+      <header class="section-head reveal"><div><small>04 / AIGC PROJECTS</small><h2>AIGC 项目相关</h2></div><p>从真实输入、风格参考到最终结果，<br>展示工作流如何转化为可用的视觉应用。</p></header>
+      <div class="project-tabs reveal" role="tablist" aria-label="AIGC 项目案例"><button class="active" data-project="project-one" role="tab" aria-selected="true"><i>01</i><span>生活照风格迁移</span><small>PHOTO STYLE TRANSFER</small></button><button data-project="project-two" role="tab" aria-selected="false"><i>02</i><span>线稿色卡上色</span><small>PALETTE GUIDED COLORING</small></button><button data-project="project-three" role="tab" aria-selected="false"><i>03</i><span>多图参考生成</span><small>MULTI-REFERENCE GENERATION</small></button><button data-project="project-four" role="tab" aria-selected="false"><i>04</i><span>动漫联名平面视觉</span><small>PROMPT-DRIVEN GRAPHICS</small></button></div>
+
+      <div class="project-panel active" id="project-one" role="tabpanel">
+        <article class="workflow project-workflow reveal">
+          <div class="case-copy"><small>CASE STUDY / 001</small><h3>生活照风格迁移<br>应用工作流</h3><p>用户上传一张生活照与一张风格参考图，工作流提取参考图的线条、色彩和质感，同时保留原始人物身份、姿态与画面语义，输出新的视觉风格。</p><ul><li>COMFYUI</li><li>STYLE TRANSFER</li><li>IDENTITY</li><li>REFERENCE IMAGE</li></ul><dl><div><dt>输入</dt><dd>生活照 + 风格参考</dd></div><div><dt>控制</dt><dd>人物结构与内容保持</dd></div><div><dt>输出</dt><dd>风格化人物图像</dd></div></dl></div>
+          <div class="style-reference"><header><small>STYLE REFERENCE</small><b id="styleLabel">A / 可爱线稿风格</b></header><img id="styleImage" src="assets/images/workflows/workflow-02.webp" alt="迁移使用的风格参考图"></div>
+        </article>
+        <article class="compare workflow-compare reveal"><header><div><small>BEFORE / AFTER</small><h3>原始输入与最终结果对比</h3></div><div class="example-switch"><button class="active" data-example="a">案例 A</button><button data-example="b">案例 B</button></div><p>拖动滑块查看差异 ↔</p></header><div class="compare-box"><div class="side before"><img id="beforeImage" src="assets/images/workflows/workflow-01.webp" alt="原始生活照"><b>ORIGINAL PHOTO</b></div><div class="side after"><img id="afterImage" src="assets/images/workflows/workflow-03.webp" alt="风格迁移结果"><b>TRANSFER RESULT</b></div><input type="range" min="5" max="95" value="50" aria-label="拖动对比原图与结果图"><span class="handle">↔</span></div></article>
+      </div>
+
+      <div class="project-panel" id="project-two" role="tabpanel">
+        <article class="workflow project-workflow reveal">
+          <div class="case-copy"><small>CASE STUDY / 002</small><h3>色卡引导线稿<br>自动上色工作流</h3><p>输入角色线稿与指定色卡，工作流识别人物结构和封闭区域，并依据配色关系完成角色、服装与背景的统一上色，在保留原始线条特征的同时快速形成可用成品。</p><ul><li>COMFYUI</li><li>LINE ART</li><li>COLOR PALETTE</li><li>STRUCTURE CONTROL</li></ul><dl><div><dt>输入</dt><dd>角色线稿 + 指定色卡</dd></div><div><dt>控制</dt><dd>线条结构与配色关系</dd></div><div><dt>输出</dt><dd>完整上色角色图</dd></div></dl></div>
+          <div class="style-reference palette-reference"><header><small>COLOR PALETTE</small><b id="paletteLabel">A / 蓝黄配色</b></header><img id="paletteImage" src="assets/images/workflows/workflow-07.webp" alt="上色使用的色卡"></div>
+        </article>
+        <article class="compare workflow-compare reveal"><header><div><small>LINE ART / COLOR RESULT</small><h3>线稿与最终上色效果对比</h3></div><div class="example-switch coloring-switch"><button class="active" data-coloring-example="a">案例 A</button><button data-coloring-example="b">案例 B</button></div><p>拖动滑块查看差异 ↔</p></header><div class="compare-box"><div class="side before"><img id="lineartImage" src="assets/images/workflows/workflow-08.webp" alt="原始角色线稿"><b>ORIGINAL LINE ART</b></div><div class="side after"><img id="coloredImage" src="assets/images/workflows/workflow-09.webp" alt="最终上色成品"><b>COLOR RESULT</b></div><input type="range" min="5" max="95" value="50" aria-label="拖动对比线稿与上色结果"><span class="handle">↔</span></div></article>
+      </div>
+      <div class="project-panel" id="project-three" role="tabpanel">
+        <article class="multi-reference reveal">
+          <header><div><small>CASE STUDY / 003</small><h3>多图片参考生成</h3></div><p>用户分别输入场景、角色、画风与姿势四张参考图，工作流提取各图的关键视觉条件并进行融合，直接生成构图、角色特征与整体风格统一的最终图像。</p></header>
+          <div class="reference-flow" aria-label="多图参考生成流程"><span>场景参考</span><i>＋</i><span>角色参考</span><i>＋</i><span>画风参考</span><i>＋</i><span>姿势参考</span><b>→</b><strong>最终图</strong></div>
+          <div class="reference-cases">
+            <button class="reference-case open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-13.webp" data-name="多图参考生成案例 A"><img src="assets/images/workflows/workflow-13.webp" alt="场景、角色、画风、姿势参考与最终结果案例 A" loading="lazy"><span><small>EXAMPLE / A</small><b>暗夜街景 · 角色融合</b><em>点击查看完整案例 ↗</em></span></button>
+            <button class="reference-case open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-14.webp" data-name="多图参考生成案例 B"><img src="assets/images/workflows/workflow-14.webp" alt="场景、角色、画风、姿势参考与最终结果案例 B" loading="lazy"><span><small>EXAMPLE / B</small><b>雨夜街景 · 角色融合</b><em>点击查看完整案例 ↗</em></span></button>
+          </div>
+        </article>
+      </div>
+      <div class="project-panel" id="project-four" role="tabpanel">
+        <article class="prompt-project reveal">
+          <header><div><small>CASE STUDY / 004</small><h3>优衣库动漫联名<br>平面风格图片制作</h3></div><div><p>围绕动漫联名服装的平面印花方向，通过提示词工程建立角色轮廓、限制色、强对比构图与印刷质感等视觉约束，批量生成风格统一、主题各异的系列图像。</p><ul><li>PROMPT ENGINEERING</li><li>ANIME COLLAB</li><li>GRAPHIC PRINT</li><li>STYLE CONSISTENCY</li></ul></div></header>
+          <div class="prompt-formula"><span><i>01</i>角色与动作</span><b>＋</b><span><i>02</i>限制色体系</span><b>＋</b><span><i>03</i>平面构图</span><b>＋</b><span><i>04</i>印花质感</span><strong>系列化输出</strong></div>
+          <div class="prompt-gallery">
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-15.webp" data-name="动漫联名平面视觉 01"><img src="assets/images/workflows/workflow-15.webp" alt="绿色双马尾角色平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-16.webp" data-name="动漫联名平面视觉 02"><img src="assets/images/workflows/workflow-16.webp" alt="青色花卉角色平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-17.webp" data-name="动漫联名平面视觉 03"><img src="assets/images/workflows/workflow-17.webp" alt="荧光绿色角色平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-18.webp" data-name="动漫联名平面视觉 04"><img src="assets/images/workflows/workflow-18.webp" alt="彩色星形角色平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-19.webp" data-name="动漫联名平面视觉 05"><img src="assets/images/workflows/workflow-19.webp" alt="粉色恶魔角色平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-20.webp" data-name="动漫联名平面视觉 06"><img src="assets/images/workflows/workflow-20.webp" alt="蓝绿色剑士平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-21.webp" data-name="动漫联名平面视觉 07"><img src="assets/images/workflows/workflow-21.webp" alt="绿色花束角色平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-22.webp" data-name="动漫联名平面视觉 08"><img src="assets/images/workflows/workflow-22.webp" alt="红黑巫女角色平面视觉" loading="lazy"></button>
+            <button class="open-modal" data-type="gallery" data-src="assets/images/workflows/workflow-23.webp" data-name="动漫联名平面视觉 09"><img src="assets/images/workflows/workflow-23.webp" alt="蓝黑时钟角色平面视觉" loading="lazy"></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="videos" class="section videos-section"><div class="wrap">
+      <header class="section-head reveal"><div><small>05 / MOTION & DESIGN</small><h2>AI 视频与视觉设计</h2></div><p>从脚本拆解、分镜、画面生成到动态制作，<br>串联完整的 AI 视频生产链路。</p></header>
+      <div class="videos reveal" id="videoGrid"></div><p class="video-note">抖音视频将优先尝试站内播放；如平台限制嵌入，则保留一键跳转原视频。</p>
+    </div></section>
+
+    <section id="projects" class="section wrap projects-section">
+      <header class="section-head reveal"><div><small>06 / PROJECT EXPERIENCE</small><h2>项目经历</h2></div><p>围绕模型、工作流与内容应用，<br>把生成式 AI 转化为具体生产方案。</p></header>
+      <div class="project-grid reveal">
+        <article class="project-card project-featured">
+          <header><span>01</span><small>GAME ART PIPELINE</small></header>
+          <div class="project-main"><div><p class="project-client">字节 · 朝夕光年</p><h3>游戏美术 AIGC<br>生产流程探索</h3></div><strong>技术方案<br>模型训练<br>流程设计</strong></div>
+          <ul class="project-modules"><li><i>01</i><span>纸娃娃系统</span><b>角色三视图模型训练</b></li><li><i>02</i><span>3D 建筑资产</span><b>贴图画风迁移流程</b></li><li><i>03</i><span>角色服装资产</span><b>服装贴图复用方案</b></li></ul>
+        </article>
+        <article class="project-card"><header><span>02</span><small>KNOWLEDGE DELIVERY</small></header><p class="project-client">京东云</p><h3>AIGC 应用教程制作</h3><p>复杂能力拆解 · 教程结构 · 应用示范</p></article>
+        <article class="project-card"><header><span>03</span><small>CAMERA PRODUCT</small></header><p class="project-client">妙鸭相机</p><h3>视觉模板设计</h3><p>风格方案 · 模板生产 · 用户体验</p></article>
+        <article class="project-card"><header><span>04</span><small>CREATIVE APPLICATION</small></header><p class="project-client">海外 AI 绘画平台</p><h3>趣味应用设计</h3><p>生活照风格迁移 · 全参考绘图流程</p></article>
+        <article class="project-card"><header><span>05</span><small>PROMPT ENGINEERING</small></header><p class="project-client">服装视觉定制</p><h3>优衣库风格 T恤图案</h3><p>提示词工程 · 图案生成 · 风格控制</p></article>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section wrap">
+      <header class="section-head reveal"><div><small>07 / CAPABILITIES</small><h2>能力与工具</h2></div><p>从需求理解到生产落地，<br>连接创作、技术与团队协作。</p></header>
+      <div class="capabilities reveal"><article><h3>核心能力</h3><ul><li>ComfyUI 工作流设计</li><li>AI 模型训练</li><li>风格模型开发</li><li>风格一致性控制</li><li>AI 视频全流程制作</li><li>视觉方案设计</li><li>流程优化与标准化</li><li>需求分析与项目推进</li><li>跨团队沟通</li><li>团队协作与管理</li></ul></article><article><h3>软件 / 技术</h3><ul><li>ComfyUI</li><li>Stable Diffusion</li><li>ControlNet</li><li>LoRA</li><li>Photoshop</li><li>Seedance</li><li>MiniMax H3</li></ul></article></div>
+    </section>
+
+    <section id="contact" class="contact wrap reveal">
+      <small>LET'S BUILD SOMETHING USEFUL</small><h2>让视觉创意，成为<br><em>可持续的生产能力。</em></h2><p>模型训练、AIGC 视觉工作流、AI 视频及项目协作，欢迎交流。</p>
+      <div class="contact-layout">
+        <div class="contact-grid"><a href="mailto:cbjr4212@163.com"><small>EMAIL</small><b>cbjr4212@163.com</b><i>↗</i></a><a href="tel:13810783170"><small>PHONE</small><b>138 1078 3170</b><i>↗</i></a></div>
+        <button class="qr open-modal" data-type="wechat" aria-label="放大查看微信二维码"><img src="assets/images/contact/wechat-qr.webp" alt="刘多奎的微信二维码"><span>点击放大</span></button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 LIU DUOKUI</span><span>TECHNICAL ART × GENERATIVE AI</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <dialog id="modal"><button class="close" aria-label="关闭">×</button><div id="modalBody"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>

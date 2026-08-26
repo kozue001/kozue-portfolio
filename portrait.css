@@ -1,0 +1,24 @@
+.portrait-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 43%;
+  border: 1px solid #20363d;
+  filter: saturate(.82) contrast(1.04) brightness(.88);
+}
+
+.portrait::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 58%, rgba(3, 7, 8, .66));
+  box-shadow: inset 0 0 70px rgba(2, 5, 6, .27);
+}
+
+.portrait .scan,
+.portrait > p,
+.portrait .corner {
+  z-index: 3;
+}

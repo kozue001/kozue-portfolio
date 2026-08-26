@@ -1,0 +1,63 @@
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.project-card {
+  min-height: 220px;
+  padding: 28px;
+  border: 1px solid #1b2c32;
+  background: linear-gradient(145deg, rgba(14,22,26,.96), rgba(7,12,14,.96));
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  right: -90px;
+  bottom: -100px;
+  border: 1px solid rgba(85,230,220,.09);
+  border-radius: 50%;
+}
+
+.project-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #1b2c32;
+}
+
+.project-card header span { color: #55e6dc; font: 12px Consolas, monospace; }
+.project-card header small { color: #52656b; font: 8px Consolas, monospace; letter-spacing: .14em; }
+.project-client { color: #55e6dc !important; font: 600 clamp(15px, 1.2vw, 18px)/1.3 "Microsoft YaHei", sans-serif !important; letter-spacing: .04em; margin: 24px 0 10px !important; }
+.project-card h3 { margin: 0; font-size: 24px; line-height: 1.4; }
+.project-card > p:last-child { color: #718389; font-size: 11px; margin-top: 22px; }
+
+.project-featured {
+  grid-column: 1 / -1;
+  min-height: 420px;
+  padding: 34px;
+  background: radial-gradient(circle at 82% 25%, rgba(85,230,220,.1), transparent 25%), linear-gradient(145deg,#101a1e,#070c0f);
+}
+
+.project-main { display: flex; justify-content: space-between; align-items: end; margin: 34px 0 40px; }
+.project-main h3 { font-size: clamp(30px,3.3vw,48px); letter-spacing: -.04em; }
+.project-main strong { text-align: right; color: #53676c; font: 10px/1.8 Consolas, monospace; letter-spacing: .12em; }
+.project-modules { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; list-style: none; padding: 0; margin: 0; }
+.project-modules li { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; padding: 18px; border: 1px solid #294047; background: rgba(5,10,12,.55); }
+.project-modules i { grid-row: 1 / 3; color: #55e6dc; font: 10px Consolas,monospace; font-style: normal; }
+.project-modules span { color: #62757b; font-size: 9px; }
+.project-modules b { font-size: 13px; font-weight: 500; }
+
+@media (max-width: 760px) {
+  .project-grid { grid-template-columns: 1fr; }
+  .project-featured { grid-column: auto; padding: 25px; }
+  .project-main { display: block; margin: 28px 0; }
+  .project-main strong { display: none; }
+  .project-modules { grid-template-columns: 1fr; }
+}
